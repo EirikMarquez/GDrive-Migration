@@ -16,7 +16,7 @@ Two Google Apps Scripts that transfer **ownership** of your Drive files from an 
 
 ## Setup - Old Account
 
-1. Go to [script.new](https://script.new) while signed in to that account.
+1. Go to [script.new](https://script.new) while signed in to your old account.
 2. Delete the sample code, then paste in the old-account.gs code.
 3. Fill in the two email addresses at the top. Use the same two lines in both scripts:
    ```js
